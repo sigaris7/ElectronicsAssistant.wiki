@@ -1,1 +1,1 @@
-a
+![ElectronicsAssistant_3_0_0_3](https://user-images.githubusercontent.com/59264673/112854436-238bb600-90ae-11eb-9f61-7f6e40117e32.jpg)
