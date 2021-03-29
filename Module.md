@@ -1,1 +1,1 @@
-a
+[Thermal minimal traces width](https://github.com/sigaris7/ElectronicsAssistant/wiki/Thermal-minimal-traces-width)
