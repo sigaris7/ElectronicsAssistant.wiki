@@ -10,5 +10,7 @@ The author is not responsible for any damage caused by the program.
 
 [Installation](https://github.com/sigaris7/ElectronicsAssistant/wiki/Installation)
 
+[Module](https://github.com/sigaris7/ElectronicsAssistant/wiki/Module)
+
 
 
