@@ -1,0 +1,1 @@
+The program does not need installation. Just run the file: "ElectronicsAssistant(...).exe"
